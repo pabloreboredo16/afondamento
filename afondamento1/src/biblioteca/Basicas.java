@@ -343,7 +343,7 @@ public class Basicas {
         return x;
     }
 
-    // FUNCION PARA RELLENAR UN VECTOR DE ENTEROS
+    // FUNCION PARA RELLENAR UN VECTOR DE ENTEROS Y DOUBLES
     public static int[] rellenarVector(int size) {
         Scanner sc = new Scanner(System.in);
         int[] vector = new int[size];
@@ -354,8 +354,18 @@ public class Basicas {
         }
         return vector;
     }
+    public static double[] rellenarVectorDoubles(int size) {
+        Scanner sc = new Scanner(System.in);
+        double[] vector = new double[size];
+        System.out.println("Añade " + size + " numeros");
+        for (int i = 0; i < size; i++) {
+            System.out.print("Elemento [" + i + "]: ");
+            vector[i] = Double.parseDouble(sc.nextLine().replace(',', '.'));
+        }
+        return vector;
+    }
 
-    // FUNCION PARA IMPRIMIR VECTOR 
+    // FUNCION PARA IMPRIMIR VECTOR DE ENTEROS Y DOUBLES
     public static void imprimirVector(int[] array) {
         for (int elemento : array) {
             System.out.printf("%5d\n", elemento);
